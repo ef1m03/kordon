@@ -27,7 +27,7 @@ if ($Uninstall) {
 }
 
 $arch = if ($env:PROCESSOR_ARCHITECTURE -eq 'ARM64') { 'arm64' } else { 'amd64' }
-$base = 'https://github.com/ef1m03/kordon/releases/download/v2.0.1'
+$base = 'https://github.com/ef1m03/kordon/releases/download/v2.0.2'
 $name = "kordon-windows-$arch.exe"
 New-Item -ItemType Directory -Force $dir | Out-Null
 Write-Host 'Скачиваю Kordon…'
