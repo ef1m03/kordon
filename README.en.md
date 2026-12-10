@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/img/hero-en.png" alt="Kordon - a kill switch for apps"></p>
+<p align="center"><img src="docs/img/v2/hero-en.png" alt="Kordon - a kill switch for apps"></p>
 
 <h3 align="center">A kill switch for apps. Your VPN drops, your IP changes or the internet goes away - Kordon freezes Claude, ChatGPT, Cursor and other apps you chose within a fraction of a second. The right IP is back - they carry on as if nothing happened. And the remote is in your Telegram.</h3>
 
@@ -15,16 +15,16 @@
 
 <table>
   <tr>
-    <td width="33%"><img src="docs/img/tray-ok-en.png" alt="Kordon tray window: protected"><p align="center"><b>All good</b><br><sub>IP and country, protected apps, one-click actions</sub></p></td>
-    <td width="33%"><img src="docs/img/tray-frozen-en.png" alt="Kordon tray window: apps are paused"><p align="center"><b>The VPN dropped</b><br><sub>apps paused, a ring counts down to closing</sub></p></td>
-    <td width="33%"><img src="docs/img/tray-ok-light-en.png" alt="Kordon tray window in the light theme"><p align="center"><b>Light theme</b><br><sub>system, light or dark - your choice in settings</sub></p></td>
+    <td width="33%"><img src="docs/img/v2/tray-ok-en.png" alt="Kordon tray window: protected"><p align="center"><b>All good</b><br><sub>IP and country, protected apps, one-click actions</sub></p></td>
+    <td width="33%"><img src="docs/img/v2/tray-frozen-en.png" alt="Kordon tray window: apps are paused"><p align="center"><b>The VPN dropped</b><br><sub>apps paused, a ring counts down to closing</sub></p></td>
+    <td width="33%"><img src="docs/img/v2/tray-ok-light-en.png" alt="Kordon tray window in the light theme"><p align="center"><b>Light theme</b><br><sub>system, light or dark - your choice in settings</sub></p></td>
   </tr>
 </table>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/img/panel-overview-dark-en.png">
-    <img src="docs/img/panel-overview-light-en.png" width="760" alt="Kordon panel: protection status, IP and country, pauses this week, recent events">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/img/v2/panel-overview-dark-en.png">
+    <img src="docs/img/v2/panel-overview-light-en.png" width="760" alt="Kordon panel: protection status, IP and country, pauses this week, recent events">
   </picture>
 </p>
 <p align="center"><sub>The tray window and the full panel. Demo data; the app follows the system language.</sub></p>

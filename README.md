@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/img/hero.png" alt="Kordon - kill switch для приложений: VPN отвалился - программы замёрзли, вернулся - работают дальше">
+  <img src="docs/img/v2/hero.png" alt="Kordon - kill switch для приложений: VPN отвалился - программы замёрзли, вернулся - работают дальше">
 </p>
 
 <h3 align="center">Kill switch для приложений. Отвалился VPN, сменился IP или пропал интернет - Kordon за долю секунды замораживает Claude, ChatGPT, Cursor и другие программы. Вернулся правильный IP - они продолжают работу как ни в чём не бывало. А пульт - у вас в Telegram.</h3>
@@ -25,9 +25,9 @@
 
 <table>
   <tr>
-    <td width="33%"><img src="docs/img/tray-ok.png" alt="Окно Kordon: защищено"><p align="center"><b>Всё в порядке</b><br><sub>IP и страна, что под защитой, действия в один клик</sub></p></td>
-    <td width="33%"><img src="docs/img/tray-frozen.png" alt="Окно Kordon: программы на паузе"><p align="center"><b>VPN отвалился</b><br><sub>программы на паузе, кольцо считает секунды до закрытия</sub></p></td>
-    <td width="33%"><img src="docs/img/tray-ok-light.png" alt="Окно Kordon в светлой теме"><p align="center"><b>Светлая тема</b><br><sub>системная, светлая или тёмная - в настройках</sub></p></td>
+    <td width="33%"><img src="docs/img/v2/tray-ok.png" alt="Окно Kordon: защищено"><p align="center"><b>Всё в порядке</b><br><sub>IP и страна, что под защитой, действия в один клик</sub></p></td>
+    <td width="33%"><img src="docs/img/v2/tray-frozen.png" alt="Окно Kordon: программы на паузе"><p align="center"><b>VPN отвалился</b><br><sub>программы на паузе, кольцо считает секунды до закрытия</sub></p></td>
+    <td width="33%"><img src="docs/img/v2/tray-ok-light.png" alt="Окно Kordon в светлой теме"><p align="center"><b>Светлая тема</b><br><sub>системная, светлая или тёмная - в настройках</sub></p></td>
   </tr>
 </table>
 
@@ -188,24 +188,24 @@ curl -fsSL https://raw.githubusercontent.com/ef1m03/kordon/main/scripts/install.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/img/panel-overview-dark.png" alt="Обзор: защищено"><p align="center"><b>Обзор</b><br><sub>статус, IP и страна, остановки за неделю, последние события</sub></p></td>
-    <td width="50%"><img src="docs/img/panel-frozen-light.png" alt="Обзор: программы на паузе"><p align="center"><b>VPN отвалился</b><br><sub>программы на паузе, идёт отсчёт, разрешить IP или страну - в один клик</sub></p></td>
+    <td width="50%"><img src="docs/img/v2/panel-overview-dark.png" alt="Обзор: защищено"><p align="center"><b>Обзор</b><br><sub>статус, IP и страна, остановки за неделю, последние события</sub></p></td>
+    <td width="50%"><img src="docs/img/v2/panel-frozen-light.png" alt="Обзор: программы на паузе"><p align="center"><b>VPN отвалился</b><br><sub>программы на паузе, идёт отсчёт, разрешить IP или страну - в один клик</sub></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/panel-apps-light.png" alt="Программы под защитой"><p align="center"><b>Программы</b><br><sub>ИИ, работа, браузеры, свои программы и свои правила для каждой</sub></p></td>
-    <td width="50%"><img src="docs/img/panel-isolation-dark.png" alt="Изоляция для ИИ-агентов"><p align="center"><b>Изоляция</b><br><sub>Codex, Claude Code и терминал в отдельной машине только через VPN</sub></p></td>
+    <td width="50%"><img src="docs/img/v2/panel-apps-light.png" alt="Программы под защитой"><p align="center"><b>Программы</b><br><sub>ИИ, работа, браузеры, свои программы и свои правила для каждой</sub></p></td>
+    <td width="50%"><img src="docs/img/v2/panel-isolation-dark.png" alt="Изоляция для ИИ-агентов"><p align="center"><b>Изоляция</b><br><sub>Codex, Claude Code и терминал в отдельной машине только через VPN</sub></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/panel-allow-dark.png" alt="Правила: страны, IP и сети"><p align="center"><b>Правила</b><br><sub>разрешённые страны, IP и подсети, доверенные сети</sub></p></td>
-    <td width="50%"><img src="docs/img/panel-leaks-light.png" alt="Проверки"><p align="center"><b>Проверки</b><br><sub>утечки IP, IPv6, DNS и WebRTC, скорость до ИИ, отчёт для поддержки</sub></p></td>
+    <td width="50%"><img src="docs/img/v2/panel-allow-dark.png" alt="Правила: страны, IP и сети"><p align="center"><b>Правила</b><br><sub>разрешённые страны, IP и подсети, доверенные сети</sub></p></td>
+    <td width="50%"><img src="docs/img/v2/panel-leaks-light.png" alt="Проверки"><p align="center"><b>Проверки</b><br><sub>утечки IP, IPv6, DNS и WebRTC, скорость до ИИ, отчёт для поддержки</sub></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/panel-stats-light.png" alt="Статистика"><p align="center"><b>Статистика</b><br><sub>здоровье VPN: сколько раз падал, вернулся ли вовремя, в какие часы чаще</sub></p></td>
-    <td width="50%"><img src="docs/img/panel-history-dark.png" alt="Журнал"><p align="center"><b>Журнал</b><br><sub>смены сети и IP, паузы, закрытия - с поиском и фильтром</sub></p></td>
+    <td width="50%"><img src="docs/img/v2/panel-stats-light.png" alt="Статистика"><p align="center"><b>Статистика</b><br><sub>здоровье VPN: сколько раз падал, вернулся ли вовремя, в какие часы чаще</sub></p></td>
+    <td width="50%"><img src="docs/img/v2/panel-history-dark.png" alt="Журнал"><p align="center"><b>Журнал</b><br><sub>смены сети и IP, паузы, закрытия - с поиском и фильтром</sub></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/panel-settings-dark.png" alt="Настройки"><p align="center"><b>Настройки</b><br><sub>тема, защита, уведомления - всё переключателями</sub></p></td>
-    <td width="50%"><img src="docs/img/panel-account-light.png" alt="Аккаунт"><p align="center"><b>Аккаунт</b><br><sub>тариф и устройства, вход через Telegram, Kordon Cloud</sub></p></td>
+    <td width="50%"><img src="docs/img/v2/panel-settings-dark.png" alt="Настройки"><p align="center"><b>Настройки</b><br><sub>тема, защита, уведомления - всё переключателями</sub></p></td>
+    <td width="50%"><img src="docs/img/v2/panel-account-light.png" alt="Аккаунт"><p align="center"><b>Аккаунт</b><br><sub>тариф и устройства, вход через Telegram, Kordon Cloud</sub></p></td>
   </tr>
 </table>
 
@@ -266,7 +266,7 @@ curl -fsSL https://raw.githubusercontent.com/ef1m03/kordon/main/scripts/install.
 
 <table>
   <tr>
-    <td width="33%"><img src="docs/img/tray-frozen-light.png" alt="Окно Kordon на Mac в светлой теме"><p align="center"><b>macOS</b><br><sub>под значком в строке меню, светлое или тёмное - как система</sub></p></td>
+    <td width="33%"><img src="docs/img/v2/tray-frozen-light.png" alt="Окно Kordon на Mac в светлой теме"><p align="center"><b>macOS</b><br><sub>под значком в строке меню, светлое или тёмное - как система</sub></p></td>
     <td width="33%"><img src="docs/img/tray-win.png" alt="Окно Kordon на Windows"><p align="center"><b>Windows</b><br><sub>над часами, на Windows 10 и 11</sub></p></td>
     <td width="33%"><img src="docs/img/tray-updated.png" alt="Окно Kordon после обновления"><p align="center"><b>После обновления</b><br><sub>один раз показывает, что изменилось</sub></p></td>
   </tr>
