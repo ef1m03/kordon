@@ -4,7 +4,7 @@
 
 <h3 align="center">Kill switch для приложений. Отвалился VPN, сменился IP или пропал интернет - Kordon за долю секунды замораживает Claude, ChatGPT, Cursor и другие программы. Вернулся правильный IP - они продолжают работу как ни в чём не бывало. А пульт - у вас в Telegram.</h3>
 
-<p align="center"><b><a href="https://efimovdev.ru/kordon/">Сайт Kordon</a></b> - скачать, как работает, ответы на вопросы</p>
+<p align="center"><b><a href="https://kordon.dad/">Сайт Kordon</a></b> - скачать, как работает, ответы на вопросы</p>
 
 <p align="center">
   <a href="https://github.com/ef1m03/kordon/releases/latest"><img src="https://img.shields.io/github/v/release/ef1m03/kordon?label=%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F" alt="версия"></a>
@@ -25,9 +25,9 @@
 
 <table>
   <tr>
-    <td width="33%"><img src="docs/img/tray-ok.png" alt="Окно Kordon: защита включена"><p align="center"><b>Всё в порядке</b><br><sub>страна и IP крупно, что защищается, действия в один клик</sub></p></td>
-    <td width="33%"><img src="docs/img/tray-frozen.png" alt="Окно Kordon: приложения на паузе"><p align="center"><b>VPN отвалился</b><br><sub>приложения на паузе, кольцо считает секунды до закрытия</sub></p></td>
-    <td width="33%"><img src="docs/img/tray-split.png" alt="Окно Kordon: раздельная маршрутизация"><p align="center"><b>Раздельная маршрутизация</b><br><sub>часть сайтов мимо VPN, а Claude и ChatGPT - через него: это подтвердили их серверы</sub></p></td>
+    <td width="33%"><img src="docs/img/tray-ok.png" alt="Окно Kordon: защищено"><p align="center"><b>Всё в порядке</b><br><sub>IP и страна, что под защитой, действия в один клик</sub></p></td>
+    <td width="33%"><img src="docs/img/tray-frozen.png" alt="Окно Kordon: программы на паузе"><p align="center"><b>VPN отвалился</b><br><sub>программы на паузе, кольцо считает секунды до закрытия</sub></p></td>
+    <td width="33%"><img src="docs/img/tray-ok-light.png" alt="Окно Kordon в светлой теме"><p align="center"><b>Светлая тема</b><br><sub>системная, светлая или тёмная - в настройках</sub></p></td>
   </tr>
 </table>
 
@@ -69,6 +69,10 @@
 
 ## Возможности
 
+- **Новый Kordon 2.** Окно у часов и панель переделаны: крупный статус защиты, спокойная тёмная и светлая тема, плавные анимации. Знакомство при первом запуске проводит по шагам: Telegram, программы, разрешённая страна или IP, уведомления.
+- **Изоляция для ИИ-агентов (Plus и Team, бета).** Codex, Claude Code, терминал и браузер можно запустить в отдельной виртуальной машине с Linux. У неё нет доступа к файлам компьютера и к другим изоляциям, в интернет она ходит только через выбранный VPN, а интернет можно выключить прямо во время работы. На Mac с Apple Silicon - встроенными средствами macOS 26, на Windows, Linux и Mac на Intel - через Docker.
+- **Избранное.** Правый клик по программе или изоляции добавляет её в избранное: она показывается первой в панели, а в окне у часов - крупной иконкой.
+- **`kordon run` для команд в терминале.** Одна команда под защитой: VPN отвалился - команда встаёт на паузу, вернулся - продолжает.
 - **Kordon Cloud - вы на связи.** После входа окно показывает «Kordon Cloud на связи», а в панели видно, что именно работает: вход подтверждён подписанным пропуском, пульт и уведомления в Telegram на связи, обновления ставятся только с подписью, IP-адресов облако не хранит. Сама защита - на вашем компьютере и работает даже без интернета и без облака.
 - **Раздельная маршрутизация.** Если VPN пускает часть сайтов напрямую (roscomvpn-routing и подобные), сервисы проверки IP показывают разное. Kordon спрашивает серверы самих Claude, ChatGPT, Codex и Perplexity, с какого адреса к ним пришли, - раз в 15 секунд и сразу после смены сети. Сервер видит VPN - программа работает, видит домашний адрес - встаёт на паузу.
 - **Свои сервисы проверки IP.** В панели («Проверка» → «Ответы сервисов») видно, что показывает каждый сервис, и галочкой выбираются те, что участвуют в проверке.
@@ -184,33 +188,37 @@ curl -fsSL https://raw.githubusercontent.com/ef1m03/kordon/main/scripts/install.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/img/panel-overview-light.png" alt="Обзор: защита включена"><p align="center"><b>Обзор</b><br><sub>IP, IPv6, DNS, сеть и что запущено</sub></p></td>
-    <td width="50%"><img src="docs/img/panel-frozen-dark.png" alt="Обзор: приложения заморожены"><p align="center"><b>VPN отвалился</b><br><sub>приложения заморожены, идёт отсчёт, разрешить IP - после проверки и подтверждения</sub></p></td>
+    <td width="50%"><img src="docs/img/panel-overview-dark.png" alt="Обзор: защищено"><p align="center"><b>Обзор</b><br><sub>статус, IP и страна, остановки за неделю, последние события</sub></p></td>
+    <td width="50%"><img src="docs/img/panel-frozen-light.png" alt="Обзор: программы на паузе"><p align="center"><b>VPN отвалился</b><br><sub>программы на паузе, идёт отсчёт, разрешить IP или страну - в один клик</sub></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/panel-apps-light.png" alt="Приложения, браузеры и свои правила"><p align="center"><b>Приложения</b><br><sub>готовые наборы, браузеры для ИИ, свои правила: Cursor можно в NL, DE и US</sub></p></td>
-    <td width="50%"><img src="docs/img/panel-networks-dark.png" alt="Доверенные сети"><p align="center"><b>Сети</b><br><sub>дома и в офисе - без VPN, в остальных сетях защита</sub></p></td>
+    <td width="50%"><img src="docs/img/panel-apps-light.png" alt="Программы под защитой"><p align="center"><b>Программы</b><br><sub>ИИ, работа, браузеры, свои программы и свои правила для каждой</sub></p></td>
+    <td width="50%"><img src="docs/img/panel-isolation-dark.png" alt="Изоляция для ИИ-агентов"><p align="center"><b>Изоляция</b><br><sub>Codex, Claude Code и терминал в отдельной машине только через VPN</sub></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/panel-stats-light.png" alt="Статистика"><p align="center"><b>Статистика</b><br><sub>сколько раз VPN вернулся вовремя и сколько раз Kordon закрыл приложения</sub></p></td>
-    <td width="50%"><img src="docs/img/panel-history-dark.png" alt="История"><p align="center"><b>История</b><br><sub>смены сети и IP, заморозки, закрытия</sub></p></td>
+    <td width="50%"><img src="docs/img/panel-allow-dark.png" alt="Правила: страны, IP и сети"><p align="center"><b>Правила</b><br><sub>разрешённые страны, IP и подсети, доверенные сети</sub></p></td>
+    <td width="50%"><img src="docs/img/panel-leaks-light.png" alt="Проверки"><p align="center"><b>Проверки</b><br><sub>утечки IP, IPv6, DNS и WebRTC, скорость до ИИ, отчёт для поддержки</sub></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/img/panel-settings-light.png" alt="Настройки"><p align="center"><b>Настройки</b><br><sub>всё из config.yaml - переключателями</sub></p></td>
-    <td width="50%"><img src="docs/img/panel-about-dark.png" alt="О программе: что нового"><p align="center"><b>Что нового</b><br><sub>изменения текущей версии - прямо в программе</sub></p></td>
+    <td width="50%"><img src="docs/img/panel-stats-light.png" alt="Статистика"><p align="center"><b>Статистика</b><br><sub>здоровье VPN: сколько раз падал, вернулся ли вовремя, в какие часы чаще</sub></p></td>
+    <td width="50%"><img src="docs/img/panel-history-dark.png" alt="Журнал"><p align="center"><b>Журнал</b><br><sub>смены сети и IP, паузы, закрытия - с поиском и фильтром</sub></p></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/img/panel-settings-dark.png" alt="Настройки"><p align="center"><b>Настройки</b><br><sub>тема, защита, уведомления - всё переключателями</sub></p></td>
+    <td width="50%"><img src="docs/img/panel-account-light.png" alt="Аккаунт"><p align="center"><b>Аккаунт</b><br><sub>тариф и устройства, вход через Telegram, Kordon Cloud</sub></p></td>
   </tr>
 </table>
 
 <sub>На скриншотах демонстрационные данные. Адрес роутера скрыт.</sub>
 
-- **Обзор** - статус, внешний IP, IPv6, DNS, текущая сеть и кнопки «Разрешить этот IP», «Пауза», «Проверить».
-- **Приложения** - переключатели для готовых наборов и браузеров, свои приложения и свои правила для каждого.
-- **Разрешено** - IP, подсети и страны, общие для всех приложений без своих правил.
-- **Сети** - доверенные сети: «Доверять этой сети», переименовать, удалить.
-- **Проверка** - глубокая проверка на утечки с понятными советами, что включить в VPN.
-- **Статистика** и **История** - что происходило.
-- **Настройки** - всё из `config.yaml`, переключателями: Telegram, автозапуск, что показывать рядом со значком, уведомления. Там же журнал и «Сообщить о проблеме».
-- **О программе** - версия, что в ней нового, ссылки.
+- **Обзор** - статус, внешний IP и страна, остановки за неделю, последние события, подключение и Kordon Cloud. Кнопки «Пауза» и «Проверить утечки».
+- **Программы** - переключатели для готовых наборов и браузеров, свои программы и свои правила для каждой. Правый клик - в избранное.
+- **Изоляция** (бета, Plus и Team) - каталог Codex, Claude Code, CLI и терминала и ваши изоляции: запуск, интернет вкл/выкл, общая папка.
+- **Правила** - разрешённые IP, подсети и страны, общие для всех программ без своих правил, и доверенные сети.
+- **Проверки** - проверка подключения и утечек, устройство и WebRTC, скорость до ИИ, тест защиты и отчёт для поддержки.
+- **Журнал** и **Статистика** - что происходило и как ведёт себя VPN.
+- **Настройки** - тема, защита, уведомления, автозапуск, что показывать рядом со значком.
+- **О программе** и **Аккаунт** - версия и что нового, тариф, устройства, вход через Telegram.
 
 Панель - это страница, которую отдаёт сам Kordon только на `127.0.0.1`. Открыть её можно только из меню: каждый запуск Kordon придумывает новый секретный ключ, без него сервер не отвечает. Так до настроек не дотянется ни сайт в браузере, ни другой пользователь компьютера.
 
@@ -248,7 +256,7 @@ curl -fsSL https://raw.githubusercontent.com/ef1m03/kordon/main/scripts/install.
 ## Первый запуск
 
 1. При первом запуске Kordon **запоминает текущий IP как разрешённый** и сразу открывает окно: «Это адрес VPN?». Нажмите «Нет», если VPN был выключен, - Kordon забудет этот адрес, включите VPN и разрешите его адрес. Там же можно сразу защитить уже запущенные ИИ-программы.
-2. По умолчанию защищается **Claude**. Другие приложения и браузеры включаются в панели на странице **«Приложения»**.
+2. По умолчанию защищается **Claude**. Другие приложения и браузеры включаются в панели на странице **«Программы»**.
 3. Если VPN выдаёт разные адреса в одной стране, нажмите в окне Kordon **«Разрешить всю страну»**.
 4. Автозапуск включается сам. Выключить можно в панели, в **«Настройках»**.
 
@@ -258,7 +266,7 @@ curl -fsSL https://raw.githubusercontent.com/ef1m03/kordon/main/scripts/install.
 
 <table>
   <tr>
-    <td width="33%"><img src="docs/img/tray-ok-light.png" alt="Окно Kordon на Mac в светлой теме"><p align="center"><b>macOS</b><br><sub>под значком в строке меню, светлое или тёмное - как система</sub></p></td>
+    <td width="33%"><img src="docs/img/tray-frozen-light.png" alt="Окно Kordon на Mac в светлой теме"><p align="center"><b>macOS</b><br><sub>под значком в строке меню, светлое или тёмное - как система</sub></p></td>
     <td width="33%"><img src="docs/img/tray-win.png" alt="Окно Kordon на Windows"><p align="center"><b>Windows</b><br><sub>над часами, на Windows 10 и 11</sub></p></td>
     <td width="33%"><img src="docs/img/tray-updated.png" alt="Окно Kordon после обновления"><p align="center"><b>После обновления</b><br><sub>один раз показывает, что изменилось</sub></p></td>
   </tr>
@@ -489,7 +497,7 @@ Windows (PowerShell):
 ---
 
 <p align="center">
-  © <a href="https://efimovdev.ru/?utm_source=kordon&utm_medium=github"><b>Efimov Dev</b></a> - <a href="https://efimovdev.ru/kordon/?utm_source=kordon&utm_medium=github">Сайт Kordon</a><br>
+  © <a href="https://efimovdev.ru/?utm_source=kordon&utm_medium=github"><b>Efimov Dev</b></a> - <a href="https://kordon.dad/?utm_source=kordon&utm_medium=github">Сайт Kordon</a><br>
   Нашли ошибку или есть идея - напишите в <a href="https://t.me/kordon_security_bot?start=support"><b>поддержку Kordon в Telegram</b></a>.<br>
   <a href="LICENSE">Лицензия</a> и <a href="https://efimovdev.ru/kordon/terms/">оферта</a>. Название и логотип Kordon принадлежат Efimov Dev.
 </p>

@@ -1,8 +1,8 @@
-<p align="center"><img src="docs/img/hero.png" alt="Kordon - a kill switch for apps"></p>
+<p align="center"><img src="docs/img/hero-en.png" alt="Kordon - a kill switch for apps"></p>
 
 <h3 align="center">A kill switch for apps. Your VPN drops, your IP changes or the internet goes away - Kordon freezes Claude, ChatGPT, Cursor and other apps you chose within a fraction of a second. The right IP is back - they carry on as if nothing happened. And the remote is in your Telegram.</h3>
 
-<p align="center"><b><a href="https://efimovdev.ru/kordon/en/">Kordon's site</a></b> - download, how it works, questions answered</p>
+<p align="center"><b><a href="https://kordon.dad/en/">Kordon's site</a></b> - download, how it works, questions answered</p>
 
 <p align="center">
   <a href="https://github.com/ef1m03/kordon/releases/latest"><img src="https://img.shields.io/github/v/release/ef1m03/kordon" alt="release"></a>
@@ -15,19 +15,19 @@
 
 <table>
   <tr>
-    <td width="33%"><img src="docs/img/tray-ok.png" alt="Kordon tray window: protection is on"><p align="center"><b>All good</b><br><sub>country and IP, protected apps, one-click actions</sub></p></td>
-    <td width="33%"><img src="docs/img/tray-frozen.png" alt="Kordon tray window: apps are paused"><p align="center"><b>The VPN dropped</b><br><sub>apps paused, a ring counts down to closing</sub></p></td>
-    <td width="33%"><img src="docs/img/tray-split.png" alt="Kordon tray window: split routing"><p align="center"><b>Split routing</b><br><sub>some sites go around the VPN, Claude and ChatGPT go through it: their servers confirmed it</sub></p></td>
+    <td width="33%"><img src="docs/img/tray-ok-en.png" alt="Kordon tray window: protected"><p align="center"><b>All good</b><br><sub>IP and country, protected apps, one-click actions</sub></p></td>
+    <td width="33%"><img src="docs/img/tray-frozen-en.png" alt="Kordon tray window: apps are paused"><p align="center"><b>The VPN dropped</b><br><sub>apps paused, a ring counts down to closing</sub></p></td>
+    <td width="33%"><img src="docs/img/tray-ok-light-en.png" alt="Kordon tray window in the light theme"><p align="center"><b>Light theme</b><br><sub>system, light or dark - your choice in settings</sub></p></td>
   </tr>
 </table>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/img/panel-overview-dark.png">
-    <img src="docs/img/panel-overview-light.png" width="760" alt="Kordon panel: protection status, public IP, IPv6, DNS and network">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/img/panel-overview-dark-en.png">
+    <img src="docs/img/panel-overview-light-en.png" width="760" alt="Kordon panel: protection status, IP and country, pauses this week, recent events">
   </picture>
 </p>
-<p align="center"><sub>The tray window (screenshots in Russian; the app follows the system language) and the full panel.</sub></p>
+<p align="center"><sub>The tray window and the full panel. Demo data; the app follows the system language.</sub></p>
 
 ## Why Kordon
 
@@ -47,6 +47,10 @@
 
 ## What it does
 
+- **The new Kordon 2.** The tray window and the panel are rebuilt: a big protection status, a calm dark and light theme, smooth animations. The first run walks you through it: Telegram, apps, the allowed country or IP, alerts.
+- **Isolation for AI agents (Plus and Team, beta).** Run Codex, Claude Code, a terminal or a browser in a separate Linux virtual machine. It can't see your files or other isolations, goes online only through the VPN you chose, and you can cut its internet mid-task. On Apple Silicon Macs it uses macOS 26's built-in tools, on Windows, Linux and Intel Macs - Docker.
+- **Favourites.** Right-click an app or an isolation to pin it: first in the panel, a big icon in the tray window.
+- **`kordon run` for terminal commands.** One command under protection: the VPN drops - the command pauses, it's back - the command carries on.
 - **Kordon Cloud - you're connected.** Once signed in, the window says "Kordon Cloud connected", and the panel shows what exactly works: sign in confirmed by a signed pass, the remote and Telegram alerts in touch, only signed updates installed, no IP addresses kept by the cloud. The protection itself lives on your computer and works offline and without the cloud.
 - **Split routing.** If your VPN sends some sites direct (roscomvpn-routing and the like), the IP checkers disagree. Kordon asks the servers of Claude, ChatGPT, Codex and Perplexity themselves which address they see - every 15 seconds and right after a network change. Their server sees the VPN - the app runs; it sees your home address - the app pauses.
 - **Your choice of IP check services.** The panel (Leak check → Service answers) shows what each service sees; tick the ones that take part in the check.
@@ -133,5 +137,5 @@ Not covered, honestly: Kordon works at the app level, not the network level - th
 
 ---
 
-<p align="center">© <a href="https://efimovdev.ru/?utm_source=kordon&utm_medium=github"><b>Efimov Dev</b></a> - <a href="https://efimovdev.ru/kordon/en/?utm_source=kordon&utm_medium=github">Kordon's site</a>. Found a bug or have an idea? <a href="https://t.me/kordon_security_bot?start=support">Contact Kordon support on Telegram</a>.<br>
+<p align="center">© <a href="https://efimovdev.ru/?utm_source=kordon&utm_medium=github"><b>Efimov Dev</b></a> - <a href="https://kordon.dad/en/?utm_source=kordon&utm_medium=github">Kordon's site</a>. Found a bug or have an idea? <a href="https://t.me/kordon_security_bot?start=support">Contact Kordon support on Telegram</a>.<br>
 Kordon is closed-source software, used under its <a href="https://efimovdev.ru/kordon/en/terms/">licence agreement</a> (<a href="LICENSE">license</a>; versions 1.0.0-1.2.1 were MIT, 1.2.2 GPL-3.0). The name and logo belong to Efimov Dev; official builds only from <a href="https://github.com/ef1m03/kordon/releases">Releases</a>.</p>
